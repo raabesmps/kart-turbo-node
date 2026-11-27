@@ -1,0 +1,16 @@
+{
+  "name": "kart-turbo-node",
+  "version": "0.1.0",
+  "description": "Corrida de kart no terminal feita com Node.js — desafio de projeto da Formação Node.js da DIO.",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": { "kart-turbo": "src/index.js" },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=20" },
+  "keywords": ["nodejs", "dio", "cli", "game", "kart"],
+  "author": "raabesmps",
+  "license": "MIT"
+}
