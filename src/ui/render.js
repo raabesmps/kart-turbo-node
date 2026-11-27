@@ -3,7 +3,8 @@ import { setTimeout as sleep } from 'node:timers/promises';
 import { RACERS } from '../data/racers.js';
 
 const useColor = process.stdout.isTTY && !process.env.NO_COLOR;
-export const paint = (style, text) => (useColor ? styleText(style, String(text)) : String(text));
+export const paint = (style, text) =>
+  useColor ? [].concat(style).reduce((acc, s) => styleText(s, acc), String(text)) : String(text);
 
 const DICE_FACES = ['⚀', '⚁', '⚂', '⚃', '⚄', '⚅'];
 const out = (s = '') => process.stdout.write(s + '\n');
